@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#08111F" />
+      <stop offset="100%" stop-color="#140f1a" />
+    </linearGradient>
+    <linearGradient id="rights-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="100%" stop-color="#E91E63" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg-grad)" />
+  <g transform="translate(400, 150)" opacity="0.35">
+    <!-- Scales of justice graphic -->
+    <!-- Center pillar -->
+    <path d="M-6,55 L-6,-50 H6 L6,55 Z" fill="url(#rights-grad)" />
+    <path d="M-20,55 H20 V65 H-20 Z" fill="url(#rights-grad)" />
+    <circle cx="0" cy="-60" r="10" fill="url(#rights-grad)" />
+
+    <!-- Balance beam -->
+    <path d="M-80,-40 H80 V-35 H-80 Z" fill="url(#rights-grad)" />
+
+    <!-- Left scale pan -->
+    <path d="M-80,-35 L-100,15 H-60 Z" fill="none" stroke="url(#rights-grad)" stroke-width="2" />
+    <path d="M-105,15 H-55 V18 H-105 Z" fill="url(#rights-grad)" />
+
+    <!-- Right scale pan -->
+    <path d="M80,-35 L60,15 H100 Z" fill="none" stroke="url(#rights-grad)" stroke-width="2" />
+    <path d="M55,15 H105 V18 H55 Z" fill="url(#rights-grad)" />
+
+    <!-- Outer decorative ring -->
+    <circle cx="0" cy="0" r="110" fill="none" stroke="#E91E63" stroke-width="2" stroke-dasharray="6, 10" />
+  </g>
+</svg>

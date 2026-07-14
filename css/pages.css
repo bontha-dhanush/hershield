@@ -77,24 +77,27 @@ nav ul li a.active::after {
 .page-hero-bg img {
     width: 100%;
     height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* Local SVGs should fit within the box without cropping */
+.page-hero-bg img[src$=".svg"] {
     object-fit: contain;
     object-position: center center;
 }
 
-/* Page-specific Hero Image Framing */
+/* Page-specific Hero Image Framing for Photos */
 .page-hero-bg img[src*="photo-1573496359142-b8d87734a5a2"] { /* About */
+    object-position: center 12%;
+}
+.page-hero-bg img[src*="rights.jpg"] { /* Rights */
     object-position: center 10%;
 }
-.page-hero-bg img[src*="photo-1523240795612-9a054b0db644"] { /* Rights */
-    object-position: center 18%;
+.page-hero-bg img[src*="photo-1573164713988-8665fc963095"] { /* Stories */
+    object-position: center 10%;
 }
-.page-hero-bg img[src*="photo-1473186578172-c141e6798cf4"] { /* Safety */
-    object-position: center 25%;
-}
-.page-hero-bg img[src*="photo-1573497019236-17f8177b81e8"] { /* Stories */
-    object-position: center 8%;
-}
-.page-hero-bg img[src*="photo-1517438476312-10d79c07750d"] { /* Self Defense */
+.page-hero-bg img[src*="photo-1555597673-b21d5c935865"] { /* Self Defense */
     object-position: center 15%;
 }
 .page-hero-bg img[src*="photo-1534536281715-e28d76689b4d"] { /* Contact */
