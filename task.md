@@ -1,0 +1,10 @@
+- [x] Add mobile nav toggle styles to `css/style.css`
+- [x] Clean up `index.html` duplicate code and update navigation
+- [x] Create `safety.html` (Safety Tips)
+- [x] Create `helpline.html` (Emergency Help)
+- [x] Create `cases.html` (Stories)
+- [x] Create `selfdefense.html` (Self Defense)
+- [x] Create `faq.html` (FAQ)
+- [x] Create `contact.html` (Contact)
+- [x] Clean up (delete) `safetytips.html`
+- [x] Verify pages and links using browser subagent
